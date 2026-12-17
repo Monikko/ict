@@ -1,14 +1,12 @@
 {
   "name": "ict-react",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "ICT Division Palayan City Website",
   "type": "module",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview",
-    "vercel-build": "vite build",
-    "postinstall": "chmod +x node_modules/.bin/vite || true"
+    "preview": "vite preview"
   },
   "keywords": [],
   "author": "",
