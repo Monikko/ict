@@ -1,0 +1,83 @@
+═══════════════════════════════════════════════════════════════
+         📸 QUICK GUIDE: Add Employee Photos
+═══════════════════════════════════════════════════════════════
+
+🎯 EDIT THIS FILE:
+   src/components/Team.jsx
+
+📍 FIND THIS CODE (around line 24):
+
+   const teamMembers = [
+     {
+       name: 'Feliciano C. Ramos Jr.',
+       photo: null    ← CHANGE THIS LINE
+     },
+     ...
+   ];
+
+✏️ REPLACE null WITH PHOTO URL:
+
+   const teamMembers = [
+     {
+       name: 'Feliciano C. Ramos Jr.',
+       photo: 'http://cityofpalayan.gov.ph/uploads/feliciano.jpg'
+     },
+     {
+       name: 'Erren Jason Valdez',
+       photo: 'http://cityofpalayan.gov.ph/uploads/erren.jpg'
+     },
+     {
+       name: 'Jorielyn Cucio',
+       photo: 'http://cityofpalayan.gov.ph/uploads/jorielyn.jpg'
+     },
+     {
+       name: 'Shamea U. Baniquet',
+       photo: 'http://cityofpalayan.gov.ph/uploads/shamea.jpg'
+     }
+   ];
+
+💾 SAVE FILE
+
+🔨 REBUILD:
+   npm run build
+
+✅ DONE!
+
+═══════════════════════════════════════════════════════════════
+
+📝 PHOTO REQUIREMENTS:
+
+   ✓ Format: JPG or PNG
+   ✓ Size: 800x1066 pixels (3:4 ratio)
+   ✓ Under 500KB per photo
+   ✓ Professional headshots
+   ✓ Consistent backgrounds
+
+═══════════════════════════════════════════════════════════════
+
+🔗 WHERE TO UPLOAD PHOTOS:
+
+   Option 1: WordPress Media Library
+            (Get URL after upload)
+
+   Option 2: Your web server
+            (Any accessible URL)
+
+   Option 3: Inside React project
+            (Put in src/assets/images/team/)
+
+═══════════════════════════════════════════════════════════════
+
+🧪 TEST BEFORE DEPLOYING:
+
+   npm run dev
+   
+   Open: http://localhost:5173
+   
+   Check: Photos load correctly in carousel
+
+═══════════════════════════════════════════════════════════════
+
+Need detailed help? Read: HOW-TO-ADD-PHOTOS.md
+
+═══════════════════════════════════════════════════════════════

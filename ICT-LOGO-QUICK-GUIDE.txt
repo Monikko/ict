@@ -1,0 +1,54 @@
+═══════════════════════════════════════════════════════════════
+   🎨 ICT LOGO - QUICK GUIDE
+═══════════════════════════════════════════════════════════════
+
+WHERE YOUR ICT LOGO APPEARS:
+   1. Hero section (large logo, right side)
+   2. Mandate section (small logo in card)
+   3. Browser tab (favicon)
+
+═══════════════════════════════════════════════════════════════
+   📍 CURRENT STATUS
+═══════════════════════════════════════════════════════════════
+
+Currently using this URL:
+   http://cityofpalayan.gov.ph/wp-content/uploads/2026/02/
+   PalayanCityICT_Logo-Photoroom.png
+
+If this works fine → You don't need to change anything! ✅
+
+═══════════════════════════════════════════════════════════════
+   🎯 TO USE LOCAL LOGO FILE
+═══════════════════════════════════════════════════════════════
+
+STEP 1: Put your logo here
+   src/assets/images/logo/ict-logo.png
+
+STEP 2: Put another copy here (for favicon)
+   public/ict-logo.png
+
+STEP 3: Tell me and I'll update the code!
+
+═══════════════════════════════════════════════════════════════
+   📋 LOGO REQUIREMENTS
+═══════════════════════════════════════════════════════════════
+
+   • Format: PNG (with transparent background)
+   • Size: 1000x1000 pixels minimum
+   • Background: Transparent
+   • File size: Under 500KB
+   • Square shape (1:1 ratio)
+
+═══════════════════════════════════════════════════════════════
+   ✅ EASIEST OPTION
+═══════════════════════════════════════════════════════════════
+
+If the WordPress URL works fine, leave it as is!
+
+The logo will load from WordPress when the page loads.
+
+═══════════════════════════════════════════════════════════════
+
+Need detailed instructions? See: WHERE-TO-PUT-ICT-LOGO.md
+
+═══════════════════════════════════════════════════════════════
